@@ -48,3 +48,19 @@
  .splash-logo{font-size:66px}
  .footer-logo{font-size:35px}
 }
+
+
+/* Restore the previous illustrated hero; remove the temporary children photo */
+.hero{grid-template-columns:1fr 1fr;min-height:390px;padding-top:48px;padding-bottom:48px}
+.hero-art{min-height:300px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hero-kids-photo{display:none!important}
+.site-header .brand .header-logo{display:block!important;width:124px!important;height:76px!important;object-fit:contain;opacity:1;visibility:visible}
+.splash-logo{display:block;width:min(230px,62vw);height:210px;object-fit:contain}
+.footer-logo{display:block;width:125px;height:115px;object-fit:contain}
+.logo-art{display:none!important}
+@media(max-width:720px){
+ .hero{grid-template-columns:1fr;min-height:520px;padding:30px 18px}
+ .hero-art{min-height:250px;margin:0}
+ .site-header .brand .header-logo{width:100px!important;height:62px!important}
+ .footer-logo{width:100px;height:90px}
+}
