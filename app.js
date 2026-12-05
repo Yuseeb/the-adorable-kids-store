@@ -17,3 +17,4 @@ document.getElementById('showAll').addEventListener('click',event=>{event.preven
 document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('mainNav').classList.toggle('open'));
 document.querySelectorAll('.main-nav a').forEach(link=>link.addEventListener('click',()=>document.getElementById('mainNav').classList.remove('open')));
 document.getElementById('newsletterForm').addEventListener('submit',event=>{event.preventDefault();document.getElementById('newsletterMessage').textContent='Thank you for joining our society.';event.target.reset()});
+window.addEventListener('DOMContentLoaded',()=>{const splash=document.getElementById('splashScreen');if(!splash)return;const hide=()=>splash.classList.add('is-hidden');window.setTimeout(hide,1900);splash.addEventListener('click',hide,{once:true});});
