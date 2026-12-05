@@ -54,3 +54,29 @@
 @keyframes loading-sheen{0%{transform:translateX(-120%)}100%{transform:translateX(340%)}}
 @media(max-width:760px){.splash-crest{width:min(260px,66vw);height:min(300px,46vh)}.splash-wordmark{font-size:25px;letter-spacing:2px}.splash-tagline{font-size:7px;letter-spacing:2px}}
 @media(prefers-reduced-motion:reduce){.splash-screen:before,.splash-screen:after,.silk-layer,.splash-content,.splash-crest,.splash-loading span{animation:none!important}.splash-screen{transition:none}}
+
+/* Final brand lockup: uploaded original PNG + exact house burgundy */
+:root{--burgundy:#7A1E3A;--burgundy-dark:#511329;--olive:#4B5135;--silver:#C0C0C0;--ivory:#F5F1E8}
+.brand{gap:0;min-width:190px}
+.brand-logo{width:62px;height:70px;object-fit:contain;display:block;filter:drop-shadow(0 2px 3px rgba(35,12,19,.18))}
+.brand-wordmark{display:block;margin-top:-2px;color:var(--burgundy);font:700 11px/1 var(--serif);letter-spacing:1.8px;white-space:nowrap}
+.splash-screen{background:#7A1E3A}
+.splash-screen:before{background:
+ radial-gradient(ellipse 55% 95% at 12% 30%,rgba(216,143,154,.26),transparent 67%),
+ radial-gradient(ellipse 48% 82% at 88% 72%,rgba(24,3,13,.42),transparent 70%),
+ linear-gradient(112deg,#511329 0%,#7A1E3A 19%,#9b3d59 31%,#7A1E3A 45%,#4c1027 58%,#8c2948 73%,#511329 100%);
+ background-size:180% 180%;animation:silk-drift 12s ease-in-out infinite alternate}
+.splash-screen:after{opacity:.72;background:
+ repeating-linear-gradient(104deg,transparent 0%,rgba(255,232,224,.025) 3%,rgba(255,226,216,.18) 5%,rgba(43,5,20,.16) 7%,transparent 12%),
+ repeating-linear-gradient(14deg,transparent 0%,rgba(255,255,255,.055) 8%,rgba(55,5,22,.07) 12%,transparent 17%);
+ filter:blur(10px);animation:silk-folds 10s ease-in-out infinite alternate}
+.splash-crest{width:min(330px,58vw);height:min(360px,52vh);object-fit:contain}
+.splash-wordmark{font-size:clamp(24px,3.6vw,39px);letter-spacing:clamp(2px,.5vw,5px);color:#f1dfbd}
+.splash-tagline{color:#d6c5b4;letter-spacing:3.4px}
+@media(max-width:760px){
+ .site-header{grid-template-columns:38px 1fr 95px}
+ .brand{grid-column:2;grid-row:1;min-width:0}
+ .brand-logo{width:43px;height:48px}
+ .brand-wordmark{font-size:8px;letter-spacing:1px;margin-top:0}
+ .splash-crest{width:min(270px,68vw);height:min(300px,46vh)}
+}
