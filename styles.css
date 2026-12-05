@@ -30,9 +30,9 @@
 @media(max-width:760px){.site-header .brand{height:100%;min-width:0}.brand-logo{width:51px;height:58px}.splash-screen img{width:min(220px,58vw);height:min(220px,58vw)}}
 
 /* TAK signature opening — animated burgundy silk */
-.splash-screen{position:fixed;inset:0;z-index:1000;overflow:hidden;isolation:isolate;display:grid;place-items:center;background:#4b1027;color:#f1dfb5;opacity:1;visibility:visible;transition:opacity 1s ease,visibility 1s ease}
+.splash-screen{position:fixed;inset:0;z-index:1000;overflow:hidden;isolation:isolate;display:grid;place-items:center;background:#7A1E3A;color:#f1dfb5;opacity:1;visibility:visible;transition:opacity 1s ease,visibility 1s ease}
 .splash-screen:before,.splash-screen:after{content:"";position:absolute;inset:-28%;pointer-events:none}
-.splash-screen:before{z-index:-3;background:radial-gradient(ellipse 48% 90% at 16% 42%,rgba(191,91,117,.54),transparent 65%),radial-gradient(ellipse 42% 80% at 82% 60%,rgba(25,4,14,.72),transparent 68%),linear-gradient(112deg,#3a0a1d 0%,#7a1e3a 22%,#a64b64 34%,#5b142d 49%,#8b2948 63%,#3c0b20 82%,#701b38 100%);background-size:160% 160%;animation:silk-drift 13s ease-in-out infinite alternate}
+.splash-screen:before{z-index:-3;background:radial-gradient(ellipse 48% 90% at 16% 42%,rgba(191,91,117,.54),transparent 65%),radial-gradient(ellipse 42% 80% at 82% 60%,rgba(25,4,14,.72),transparent 68%),linear-gradient(112deg,#58142b 0%,#7A1E3A 22%,#a64b64 34%,#7A1E3A 49%,#8b2948 63%,#58142b 82%,#7A1E3A 100%);background-size:160% 160%;animation:silk-drift 13s ease-in-out infinite alternate}
 .splash-screen:after{z-index:-2;opacity:.62;background:repeating-linear-gradient(102deg,transparent 0%,rgba(255,224,210,.035) 4%,rgba(255,235,221,.15) 5.2%,rgba(42,4,19,.16) 7%,transparent 11%),repeating-linear-gradient(12deg,transparent 0%,rgba(255,255,255,.035) 7%,transparent 13%);filter:blur(13px);transform:scale(1.15);animation:silk-folds 9s ease-in-out infinite alternate}
 .silk-layer{position:absolute;inset:-30%;pointer-events:none;z-index:-1;mix-blend-mode:screen;filter:blur(28px);opacity:.25}
 .silk-layer-one{background:linear-gradient(105deg,transparent 30%,rgba(255,214,220,.48) 39%,rgba(255,235,220,.08) 43%,transparent 52%);transform:rotate(-13deg);animation:silk-wave-one 11s ease-in-out infinite alternate}
