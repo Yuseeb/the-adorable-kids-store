@@ -80,3 +80,14 @@
  .brand-wordmark{font-size:8px;letter-spacing:1px;margin-top:0}
  .splash-crest{width:min(270px,68vw);height:min(300px,46vh)}
 }
+
+/* TAK visual refresh — high-specificity final overrides */
+:root{--burgundy:#7A1E3A}
+.site-header .brand{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;min-width:190px}
+.site-header .brand .brand-logo{display:block;width:62px;height:66px;max-width:100%;object-fit:contain}
+.site-header .brand .brand-wordmark{display:block;color:#7A1E3A;font-family:"Cormorant Garamond",Georgia,serif;font-size:11px;font-weight:700;letter-spacing:1.8px;line-height:1.1;margin-top:2px;white-space:nowrap}
+.splash-screen{background:#7A1E3A!important}
+.splash-screen:before{background:radial-gradient(ellipse at 18% 30%,rgba(206,132,149,.34),transparent 52%),radial-gradient(ellipse at 83% 70%,rgba(30,3,15,.45),transparent 56%),linear-gradient(115deg,#511329 0%,#7A1E3A 25%,#a94d68 39%,#7A1E3A 53%,#4d1028 72%,#7A1E3A 100%)!important;background-size:180% 180%!important;animation:silk-drift 12s ease-in-out infinite alternate!important}
+.splash-screen:after{opacity:.7!important;filter:blur(11px)!important;animation:silk-folds 10s ease-in-out infinite alternate!important}
+.splash-content .splash-crest{width:min(330px,58vw);height:min(360px,52vh);object-fit:contain}
+@media(max-width:760px){.site-header .brand .brand-logo{width:46px;height:48px}.site-header .brand .brand-wordmark{font-size:8px;letter-spacing:1px}.splash-content .splash-crest{width:min(270px,68vw);height:min(300px,46vh)}}
