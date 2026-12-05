@@ -28,3 +28,29 @@
 .category-girls{background-image:url("https://images.unsplash.com/photo-1503919545889-aef636e10ad4?auto=format&fit=crop&w=900&q=85")}
 .category-baby{background-image:url("https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=900&q=85")}
 @media(max-width:760px){.site-header .brand{height:100%;min-width:0}.brand-logo{width:51px;height:58px}.splash-screen img{width:min(220px,58vw);height:min(220px,58vw)}}
+
+/* TAK signature opening — animated burgundy silk */
+.splash-screen{position:fixed;inset:0;z-index:1000;overflow:hidden;isolation:isolate;display:grid;place-items:center;background:#4b1027;color:#f1dfb5;opacity:1;visibility:visible;transition:opacity 1s ease,visibility 1s ease}
+.splash-screen:before,.splash-screen:after{content:"";position:absolute;inset:-28%;pointer-events:none}
+.splash-screen:before{z-index:-3;background:radial-gradient(ellipse 48% 90% at 16% 42%,rgba(191,91,117,.54),transparent 65%),radial-gradient(ellipse 42% 80% at 82% 60%,rgba(25,4,14,.72),transparent 68%),linear-gradient(112deg,#3a0a1d 0%,#7a1e3a 22%,#a64b64 34%,#5b142d 49%,#8b2948 63%,#3c0b20 82%,#701b38 100%);background-size:160% 160%;animation:silk-drift 13s ease-in-out infinite alternate}
+.splash-screen:after{z-index:-2;opacity:.62;background:repeating-linear-gradient(102deg,transparent 0%,rgba(255,224,210,.035) 4%,rgba(255,235,221,.15) 5.2%,rgba(42,4,19,.16) 7%,transparent 11%),repeating-linear-gradient(12deg,transparent 0%,rgba(255,255,255,.035) 7%,transparent 13%);filter:blur(13px);transform:scale(1.15);animation:silk-folds 9s ease-in-out infinite alternate}
+.silk-layer{position:absolute;inset:-30%;pointer-events:none;z-index:-1;mix-blend-mode:screen;filter:blur(28px);opacity:.25}
+.silk-layer-one{background:linear-gradient(105deg,transparent 30%,rgba(255,214,220,.48) 39%,rgba(255,235,220,.08) 43%,transparent 52%);transform:rotate(-13deg);animation:silk-wave-one 11s ease-in-out infinite alternate}
+.silk-layer-two{background:linear-gradient(78deg,transparent 38%,rgba(255,220,211,.35) 46%,rgba(255,255,255,.07) 50%,transparent 59%);transform:rotate(9deg);animation:silk-wave-two 14s ease-in-out infinite alternate}
+.silk-grain{position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.28'/%3E%3C/svg%3E");mix-blend-mode:soft-light}
+.splash-content{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;padding:28px 20px;animation:crest-arrive 1.3s cubic-bezier(.2,.8,.2,1) both}
+.splash-crest{display:block;width:min(310px,54vw);height:min(350px,53vh);object-fit:contain;filter:drop-shadow(0 12px 24px rgba(15,2,8,.42));animation:crest-glow 5s ease-in-out infinite}
+.splash-wordmark{font:600 clamp(23px,3.4vw,38px)/1.1 var(--serif);letter-spacing:clamp(2px,.55vw,5px);margin-top:17px;color:#f3dfb6;text-shadow:0 2px 12px rgba(20,2,9,.35)}
+.splash-rule{display:flex;align-items:center;gap:13px;width:145px;margin:15px auto 10px;color:#d9bd82}.splash-rule span{height:1px;flex:1;background:linear-gradient(90deg,transparent,#d9bd82)}.splash-rule span:last-child{transform:rotate(180deg)}.splash-rule i{font-style:normal;font-size:10px}
+.splash-tagline{font:600 8px var(--sans);letter-spacing:3px;color:#d9c8b2}
+.splash-loading{width:88px;height:2px;background:rgba(228,204,174,.25);margin-top:29px;overflow:hidden}.splash-loading span{display:block;height:100%;width:40%;background:#e6c98d;animation:loading-sheen 2.6s ease-in-out infinite}
+.splash-screen.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
+@keyframes silk-drift{0%{background-position:0% 45%;transform:translate3d(-2%,0,0) scale(1.04)}100%{background-position:100% 55%;transform:translate3d(2%,1%,0) scale(1.12)}}
+@keyframes silk-folds{0%{transform:translate3d(-3%,-1%,0) rotate(-2deg) scale(1.1)}100%{transform:translate3d(3%,2%,0) rotate(2deg) scale(1.2)}}
+@keyframes silk-wave-one{0%{transform:translateX(-9%) rotate(-16deg)}100%{transform:translateX(10%) rotate(-8deg)}}
+@keyframes silk-wave-two{0%{transform:translateX(8%) rotate(13deg)}100%{transform:translateX(-9%) rotate(5deg)}}
+@keyframes crest-arrive{0%{opacity:0;transform:translateY(22px) scale(.96)}100%{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes crest-glow{0%,100%{filter:drop-shadow(0 12px 22px rgba(15,2,8,.4))}50%{filter:drop-shadow(0 12px 30px rgba(234,198,133,.2))}}
+@keyframes loading-sheen{0%{transform:translateX(-120%)}100%{transform:translateX(340%)}}
+@media(max-width:760px){.splash-crest{width:min(260px,66vw);height:min(300px,46vh)}.splash-wordmark{font-size:25px;letter-spacing:2px}.splash-tagline{font-size:7px;letter-spacing:2px}}
+@media(prefers-reduced-motion:reduce){.splash-screen:before,.splash-screen:after,.silk-layer,.splash-content,.splash-crest,.splash-loading span{animation:none!important}.splash-screen{transition:none}}
